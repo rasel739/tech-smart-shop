@@ -56,7 +56,7 @@ const Sidebar = () => {
     <div className='bg-[#FFFFFF] p-4 rounded-md shadow-md w-full md:w-64'>
       <h3 className='text-red-500 font-semibold'> SALE 40% OFF</h3>
       <ul className='flex flex-col gap-2'>
-        <li className='flex flex-col gap-1'>
+        <li className='flex flex-col gap-2'>
           {categories.map((category) => (
             <Link key={category.name} href={category.link}>
               {category.name}
